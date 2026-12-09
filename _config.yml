@@ -1,0 +1,6 @@
+title: Seu Nome | Engenheiro de Materiais
+description: Portfólio técnico em Seleção de Materiais, Simulação FEA, Processamento de Polímeros e Análise de Falhas.
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+show_downloads: false
