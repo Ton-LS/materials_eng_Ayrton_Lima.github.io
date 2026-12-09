@@ -1,0 +1,1 @@
+**[Início](index.html)** | **[Projetos](index.html#projetos-em-destaque)** | **[Congressos e Pôsteres](publicacoes-e-posters.html)** | **[Formação e Trajetória](trajetoria.html)** | 🇺🇸 **[EN](index-en.html)** | 🇨🇳 **[中文](index-zh.html)**
