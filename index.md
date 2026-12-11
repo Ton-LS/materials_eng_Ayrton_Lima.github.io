@@ -5,9 +5,9 @@
 # Engenharia de Materiais Aplicada
 **Projeto de Produto • Simulação Numérica • Processamento • Integridade Estrutural**
 
-Engenheiro de Materiais com foco em seleção estratégica de materiais, análise por elementos finitos (FEA), otimização de processos de manufatura e diagnóstico de degradação.
+Engenheiro de Materiais com formação pela Universidade Federal do riode Janeiro UFRJ com experiência abrangente em seleção estratégica de materiais, análise por elementos finitos (FEA), otimização de processos de manufatura e diagnóstico de degradação.
 
-[LinkedIn](https://linkedin.com/in/seu-perfil) | [GitHub](https://github.com/seu-usuario) | [Baixar Currículo (PDF)](assets/curriculo.pdf)
+[LinkedIn](https://linkedin.com/in/ayrton-souza) | [GitHub](https://github.com/Ton-LS) | [Baixar Currículo (PDF)](assets/curriculo.pdf)
 
 ---
 
@@ -61,7 +61,8 @@ Apresentações de trabalhos técnicos e iniciação científica em eventos da �
 
 | Evento / Congresso | Título do Trabalho | Técnicas / Materiais | Acesso |
 | :--- | :--- | :--- | :--- |
-| **CBECiMat / Congresso X (Ano)** | *Título completo do seu primeiro pôster aqui* | DRX, MEV, Liga de Alumínio | [Ver Resumo e PDF](publicacoes-e-posters.html#poster-1) |
-| **SBPMat / Evento Y (Ano)** | *Título completo do seu segundo pôster aqui* | DSC, TGA, Blenda Polimérica | [Ver Resumo e PDF](publicacoes-e-posters.html#poster-2) |
-
+| **SIAc / Congresso X (2025)** | *Análise da mesotextura do aço austenítico biomédico ASTM F138 | [Ver Resumo e PDF](publicacoes-e-posters.html#poster-1) |
+| **SIAc / Evento Y (2026)** | *Título completo do seu segundo pôster aqui* | DSC, TGA, Blenda Polimérica | [Ver Resumo e PDF](publicacoes-e-posters.html#poster-2) |
+| **Painel PEMM / SemMetalMat (2025)** | *Título completo do seu primeiro pôster aqui* | DRX, MEV, Liga de Alumínio | [Ver Resumo e PDF](publicacoes-e-posters.html#poster-3) |
+| **SIAc / SemMetalMat (2026)** | *Título completo do seu segundo pôster aqui* | DSC, TGA, Blenda Polimérica | [Ver Resumo e PDF](publicacoes-e-posters.html#poster-4) |
 *[Ver detalhes completos e galeria de pôsteres →](publicacoes-e-posters.html)*
